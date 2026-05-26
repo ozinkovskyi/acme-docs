@@ -60,3 +60,9 @@ flowchart TD
 - [notifications-svc](./notifications-svc.md)
 - [workflows-engine](./workflows-engine.md)
 - [admin-ui](./admin-ui.md)
+
+## v4 platform roadmap
+
+- Per-step parallelism in workflows-engine (Q3)
+- Customer-facing GraphQL via gateway proxy (Q3)
+- mTLS migration for ALL internal services (Q4)
