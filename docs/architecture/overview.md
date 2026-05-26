@@ -52,7 +52,7 @@ flowchart TD
 - **Security**: all internal calls require mTLS (or service-mesh identity in k8s). Public traffic is gateway-only.
 - **Migrations**: each service owns its own database + migrations. No cross-service joins; data flows through APIs.
 
-## Per-service docs
+## Per-service docs (updated 2026-05-26)
 
 - [api-gateway](./api-gateway.md)
 - [auth-svc](./auth-svc.md)
