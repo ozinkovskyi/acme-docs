@@ -26,3 +26,7 @@ Central documentation site for the [Acme Workflow](https://github.com/ozinkovsky
 ## Contributing
 
 Doc PRs go through the same review process as code. When you change behavior in a service repo, update the corresponding page here in the same PR (or a follow-up linked from it).
+
+## Recently changed
+
+This section auto-updates from CI; placeholder until then.
